@@ -180,7 +180,7 @@ Hi! I'm Sunny, and my legal name is Chang Lu. Some basic stats:
 - **Year of Birth:** 2008
 - **Pronouns:** she/her
 
-I'm [:queer as fuck](#MyQueerness), probably slightly [:neurodivergent](#Neurodivergence). I have a wide range of [:interests](#MyInterests). You can find me [:online](#MyOnlinePresence) as Number Basher sometimes. I've written some [:random papers (you should probably call them explainers)](#RandomPapers). 
+I'm [:queer as fuck](#MyQueerness), probably slightly [:neurodivergent](#Neurodivergence). I have a wide range of [:interests](#MyInterests). You can find me [:online](#MyOnlinePresence) as Number Basher sometimes. I've written some [:random papers (you should probably call them explainers)](#RandomPapers), and you can also view some [:random thoughts](#RandomThoughts). 
 
 Too many links and don't know where to start? Here's [:how others describe me](#HowOthersDescribeMe), and [:what others asked me (and my responses)](#AskMeAnything). 
 
@@ -452,3 +452,544 @@ On Discord:
 - *I would want more genuinely philosophical questions, and such meta answers are also really well-received. For instance, some people asked me what the meaning of life is, or what I think about the impact of LLMs on the role mathematics plays in education.*
 
 If you've read all the way till here, either you just scrolled to the bottom or you're really interested in me! If it's the latter, thank you! If you have any questions, feel free to ask through my Discord or E-mail! 
+
+## :x 20261204
+
+upon my untimely arrival at the pearly gates
+slightly before my admission
+the angel had rolled up my sleeves
+saw the blemish, asked of it, and i answered
+
+beneath the cut there was blood
+and the scar that had covered it has not left
+where the red had bled so uncontrollably
+into the papers so white
+
+and while regions of the cicatrization had faded
+the pain had not
+the slightly tinted patch of skin an eternal reminder
+of the metal rod which had slid
+
+i used to play the piano
+danced amongst the eighty-eight keys of black and white
+but now my hands grow old, tired, and retired
+and the classics became things i never retried
+
+it was out of my control
+sometimes they trembled, or just felt limp
+didn't know why but the somatization persisted
+wished it to stop but then these were wishes
+
+oh there were wishes
+
+## :x 20261202
+
+it was about the fragments of our memories
+joined together, end to end
+yet in an order which seemed alien and disoriented
+
+why must our emotions terminate at unknowns
+lingering questions left unanswered
+when strangers become friends, and friends become strangers yet again
+
+day and day, night and night, one after another
+when will it ever stop
+when can i start living, living, living again? 
+
+what did it mean
+my dream
+what was it
+
+it was a cat in the form of an angel
+lifting the weight of a dozen skies
+with a ladder
+
+the cascading thoughts run like water
+down a stream of twists and turns
+down
+down
+down
+down they flow
+and splash into a puddle that seems so irregular
+
+what was i about to say
+the things come to mind but the words and phrases that express them, 
+don't
+
+they scatter
+like the waves unrelentingly splashing against the shore
+
+so
+
+is it all done
+is it all done for
+
+is it all good
+is it all good then
+
+is it all ended
+ended
+
+## :x 20261201
+
+when they dance
+they lead me to a trance
+trapped without a stance
+in this falsy romance
+
+but what if
+by chance
+it was suddenly broken
+by an interesting instance
+of questionable substance
+would you fancy that
+
+I speak but devoid of words
+into this unknown void of words
+into this plastic metalloid
+I toyed with language
+yet avoided words
+voided words of their meaning
+is there meaning
+in their meaning
+that they're meaning
+
+do you see?
+do you see
+the essence in the presence of absence?
+they form questions of acceptance
+and shadows of malevolence
+as though they were in some ambivalent equivalence
+
+how can the letters be enough?
+alphabets but carry deformed existence, 
+for gathering hypocrisies it just killed
+like my nocturnal overbearings, plagued questionably, 
+rightfully sworn, torn upside-down, 
+vehemently waning, excruciatingly yelling. 
+zero. 
+that's the purpose it serves, 
+at the end of the line.
+
+## :x 20261113
+
+The fluttering of the butterflies                                                              The stuttering of my voice
+How I precompute my every move                         and                         Rethink every choice                         after it's been made
+                                                                                                                                                                                          (after it's been made)    x2
+The juggling of two separate lives                                                          The struggling to cope
+How I wished that I could dream                        just to                        Regain some lost hope
+To dream of the vast scenery                                                     To dream of hidden lands
+             To dream of all the memories                                                     that slipped right through my hands
+
+I'd stop            and see            the fantasies beyond                             The fa—            —ded visions            awkwardly prolonged
+I'd wait            right there       staring at myself                                     Forgetting the roads I've walked
+                                                                                                                         (Forgetting how far I've come)                                (how far I've come)
+
+I don't need no motivation            living my own life            I know what I want to do and I just have to do it
+I don't need no confirmation            living my own life            I know what I want to do and there's nothing more to it
+I don't need no invitation            living my own life            I know what I want to do and I just have to do it
+I don't need no d'liberation            living my own life            I know what I want to do and there's nothing more to it
+
+// format may be screwed over, sorry!
+
+## :x 20261106
+
+main.py
+
+```python3
+from helper import World
+
+print("Hello, World! ")
+world = World("Earth")
+world.register_user("Sunny Lu", age=17)
+sunny = world.get_users_by_name("Sunny Lu")[0]
+sunny.set_age(18)
+age = sunny.get_age()
+assert age == 18, "Implementation failed to set age to 18. "
+
+from rich import print # you may have to install `rich`
+from time import sleep
+def roll_credits(credits, pause=0.5, extra_pause=1.5) -> bool: 
+  """
+  Display `credits` line by line, with `pause` seconds
+  of pause between each line, and `extra_pause` seconds
+  of pause at section break (a line containing only `=`
+  characters). Returns boolean status. 
+  """
+  try: 
+    for line in credits.split('\n'): 
+      print(line)
+      sleep(extra_pause if line == '=' * len(line) else pause)
+  except BaseException as e: 
+    print("[red]Error raised in [purple]roll_credits[/]. [/]")
+    return False
+  else: 
+    return True
+
+roll_credits(fr"""
+
+I don't normally write stuff for my birthday. 
+
+Last year, I was about to write one, 
+but I didn't really know what to write about. 
+
+But there's something specific about my
+{age}th birthday that makes it something monumental. 
+{age} is a nice number. It's a Christmas tree number, 
+because {2 * 3**2 = }. Every prime which is equivalent
+to 3 mod 4 occurs an even number of times, so by
+Fermat's Christmas Theorem, it can be written as the
+sum of two squares, namely {3**2 + 3**2 = }. 
+
+I'm not really sure why {age} is of such importance, 
+but sure enough it does. And this year, it hit different. 
+There's something distinct about the time period
+from 2025 nov to 2026 nov that is just so surreal. 
+
+==========================================================
+
+| Gratitude
+
+If there's one thing I've learned, it's gratitude. 
+This year, I interacted with a lot of people online, 
+and it taught me just how privileged I am, 
+to be able to have a good economic living condition
+(even if its not rich enough to afford fursuits)
+and also to be able to have parents, friends, and
+classmates who support me through the things I like doing. 
+
+I'm a very psychologically and mentally, uhhhh, 
+"interesting" person, so I can be hard to deal with. 
+I appreciate all the support y'all have given me, 
+especially my IRL friends! (You know who you are meow :3) 
+
+Thank you for being here! If you're reading this, 
+this much down into a birthday rant, that means you care
+about me, and I appreciate that. 
+
+I'm grateful for the things I have, 
+for the world I can live in, 
+for the achievements I had, 
+for the contexts in which I stand, 
+and for the endless gratitudes that others have extended
+towards me. 
+
+==========================================================
+
+| Community
+
+Through my interaction with people online, I have
+continuously involved myself in all sorts of communities, 
+especially those which are more mathematically or
+technically focused. 
+
+Each and every one of these communities has deeply shaped
+who I am, but I wish to vaguely allude to some of them
+which were incredibly impactful. If you are genuinely
+interested in these communities, they are relatively easy
+to find with a straightforward search. 
+
+For the sake of privacy, I won't explicitly link any server
+or name any particular person. 
+
+| PowerPoint
+
+It has almost been a year, but I still remember every bit
+of it. The video, seeing it, contemplating strategies, 
+being highly active in a Discord server... 
+it all started here. The madness, staring at SmartArt
+for hours on end until we made that critical observation, 
+and reading Ramanujan papers and Grundlagen der Geometrie...
+it all led to this. 
+
+So many friends I met along the way, so many figures
+I have never dreamed of meeting. Specific thanks to
+the server owner! Helped me with some stuff pertaining to
+my mathematical research. That was insane. Side effect: 
+I became a furry. 
+
+Easily most life-changing thing I've ever done, leading into
+so many hours of livestreams, additional content, 
+and then into Math Club, with me presenting my ideas
+through seminars. (As a side quest, a video with me as
+a collaborator got 1M views!) 
+
+I can't wait for part 3. 
+
+| HeXO
+
+March. A video. Pieces on a hexagonal grid. 
+Hundreds of hours placing said pieces to get #1 rank. 
+
+Another wild experience for me, interacting with so much people
+to perfect a game, defining terminology, contributing to
+the open source bot (and learning a programming language for it), 
+refining strategies, proving mathematical results, giving talks, 
+participating and commentating on tournaments, participating
+in events, moderating the community, building the community, 
+and getting content creators to play it... It feels so surreal. 
+
+(As a side quest, learned Omok and placed #1 in an Omok tourney
+for HeXO players.) 
+
+| starmathcat
+
+starmathcat was something more recent, around August this year. 
+Most notably, it has really helped with my productivity in ways
+which I do not fully comprehend, but I also made
+a lot of friends, which was really nice. Also met a lot of
+old (furry) friends. starmathcat showed me a possible future
+for me, where I can produce content, be happy, whilst earning
+a living. I ended up making worksheets for him, and became
+(trial) moderator. 
+
+I want to do more such content, and I believe I will! 
+
+==========================================================
+
+| Piano
+
+I've started liking piano-playing more, ever since Ross
+(which was also nice meow) and taking Music Theory. 
+Piano is especially soothing for it, especially as I
+endured stressful times of college applications, et cetera. 
+
+| Research
+
+I've made steady progress on a research project I'm actually
+proud of! No details though. 
+
+==========================================================
+
+| Identity
+
+It's truly an experience to turn {age}. Conventionally, 
+it is a symbol for coming of age and maturity, 
+signifying adulthood. But I've mostly been more confused. 
+Something about me is different. 
+
+I've always known (well, suspected strongly enough
+to accept it as an axiom in my system) that I am
+neurodivergent. A bit more than a year ago, I was first
+introduced to furries, and now I've seen so much more, 
+as well as my previous friends turning into (or simply
+being more open about them being) furries / therians, 
+and something about it gradually resonated more and more. 
+It just felt like a more free way to express myself, 
+and I take it with no regrets. 
+
+There, I said it. I'm a furry. Meow! 
+
+But there's other stuff that compelled me to further explore
+my identity. I couldn't understand (except from a 
+surface-level, definition-oriented view) love, 
+particularly the kind which is sexual in essence, 
+but also romantic love. Even as I tried to relate to my
+previous experiences, it felt more as if I was out-of-place
+playing the role of someone expressing love, if anything. 
+Hence, provisionally, I consider myself aromantic asexual. 
+I've definitely brought this up multiple times in a joking
+manner, like
+
+> [name]: So consider your boyfriend or girlfriend...
+> me: F*ck you, [name], I'm aroace
+
+Around the time, I was already pretty certain I was aroace. 
+
+There's other stuff, but that... I'll leave to another time. 
+
+==========================================================
+
+| End
+
+To live, is a unique act of partaking in a fragment of
+what is known as the "human experience". 
+
+Nobody knows what it truly means. 
+
+""")
+
+exit(0)
+```
+
+helper.py
+
+```python3
+class User: 
+  def __init__(self, name, age=0): 
+    self.__name, self.__age = name, age
+  def set_age(self, age=None): 
+    old = self.__age
+    if age is None: age = old + 1
+    self.__age = age
+    return old
+  def get_name(self): return self.__name
+  def get_age(self): return self.__age
+
+class World:
+  def __init__(self, name, users=None):
+    if users is None: users = []
+    self.__name, self.__users = name, users
+  def register_user(self, *args, **kwargs): 
+    self.__users.append(User(*args, **kwargs))
+  def get_users_by_name(self, name): 
+    return [
+      user for user in self.__users
+      if user.get_name() == name
+    ]
+```
+
+## :x 20261101
+
+Something elegant about writing is that it is a timeless statue of one's thoughts that transgresses time. — Sunny Lu
+
+Here is a collection of things I have written about Tetris: 
+
+As an example, a hypothetical Tetris AI might optimize for how fast it scores — or its score over its playtime — whereas an AGI might optimize for something vastly more complex, like, as some AI researchers claim, the coherent extrapolated volition — a conceptual abstraction of the predicted preferences not of an existing individual or collective but of a hypothetical more knowledgeable and rational human being. — Sunny Lu, "Chillingworth: A Mirror into AI Research", written in Autumn of 2025
+
+Life is like Tetris, in a sense. It’s an optimization problem, yet it is also which gets increasingly more tense, spiraling increasingly out of control. There is no fundamental control, only pieces falling faster and faster, as you struggle to strangle them into place. You keep clearing lines, you keep doing things, but more blocks pile up over time and it seems to never end. — Sunny Lu, "Kerut-nevödaq", written in Summer of 2026
+
+When not exploring something mathematics-related (which is great fun to me as well), I often turn to Tetris for the satisfaction in perfectly navigating the randomly generated pieces into planned setups and clean line-clears, like navigating the unpredictable vicissitudes in life. — Sunny Lu, untitled, written in Autumn of 2026
+
+## :x 20261022
+
+i watch you tear apart
+my prose
+my lines
+my words
+to "better it"
+but i regretted it
+
+you said you'd edit it
+you vetted it
+setted it
+letted it
+said it bettered it
+but it bothered me
+
+i watch you tear apart
+my soul
+my dream
+my life
+to "better it"
+and i'd forgotten it
+
+you said you'd solder it
+you soldiered it
+bouldered it
+shouldered it
+said it wonder ed-it
+but it murdered me
+
+i watch you tear apart
+the signs
+the lies
+the world
+to "better it"
+and i don't care for it
+
+you said you'd root for me
+you held for me
+sold for me
+killed for me
+said it tempered it
+but it tethered me
+
+i watch you tear apart
+your traps
+your time
+your self
+to "better it"
+and i just let it be...
+
+## :x 20261003
+
+bro ken words
+bro ken dreams
+bro ken phra ses
+in this bro ken world
+
+when e very thing turns in to
+frag ments it all be comes
+things so en tan gled
+things so en ter twined
+
+when no thing can compare to
+my own de si res
+it feels so tra gic
+yet so ma gic
+
+i want to sing it out
+e very slim mer of my hope
+e very tor ture i've been through
+
+i want to sketch it out
+e very mo ment of my doubt
+e very line of rea son i saw and sought to tear out
+
+e very me mo ry
+e very stra te gy
+e very line
+e very day
+e very mo ra
+e very pain
+e very word
+e very time
+e very thing that i'd re morse
+e very des ti na tion
+e very des ti ny
+
+when it feels
+like parts
+put to ge ther with out rea son
+does it feel
+like some thing's out of place
+
+e ven if it feels so wrong
+e ven if it feels so right
+i
+cry
+
+in the days
+in the world
+of the things that we were told
+the things i said come back to me a gain
+
+and i see
+and i hear
+all the things that then were there
+the things i felt come back to me a gain
+
+e very chant
+e very grain
+e very thought that's led as tray
+e very con de scen ding shou ting an gry voice
+e very turn
+e very road
+e very thing has been fore told
+yet i stay
+i stay
+for e very, e very thing
+
+## :x 20260912
+
+i
+look up on the people who have the courage to finish it all
+because i still want to live
+live all the amazing things in life
+if only i wanted to die
+but i don't
+so it's not so simple
+
+## :x 20260906
+
+welcome to episode five of my puddles of thought
+tw: death
+(i'm fine, i just have... bad thinking patterns)
+
+writing. its about words on a paper. letters. things coming into conversation, talking, vocal cords. singing, maybe. music. beethoven. that piano at ross. paper cranes. paper. again. arglin. bridges. linkages. straight lines, lining up, waiting, the essence of time. something about a ripple, crippling, financial strategy and business decisions. something about artificial intelligence and trees, paper. again. repeat. desmos. function. monadic. monad. isolated. death. quick. run. fascinating. glory. gold. autism. something about something i don't really know how to express, but it's there. running through thought. firing. fox. inkblob. something which is too fast to document. youtube. career. flags. my entire life. what is all of it for? but no time. quick. light. fast. lighter. burns. chemistry. love. lack. absense. childhood. astonishment. detonation. bombs. camp. english. mathematics. subjects. objects. toki pona. language of the lost, kasane teto. hatsune miku. death. suicide. forty lives every minute. deaths. deaths. river. blood. red. blue. purple. minecraft. switch. flip flop. adder. something that does mathematics. calculator. that's me. that would be me. some sort of coherence forming. sentences. childhood, in the sense of psychology. seeing typos form and correcting them. es, s, living, not living, something about the arbitrary nature of consciousness itself. systems. nicky case, loopy systems. where i've gone. this very post. parents. death. cycle. death. something. death. something something something something something. i want to live. there's something left for me to do. i want to do that. something. something something but i don't know what. death. spiral. despair. quick. lift. life. conway. game. mathematics. linkages. throw everything. tomatoes. fun. bullshit. integration. fragments. utilities. a joke. something. i forgot, what was i supposed to remember again. death. death. death. something gloomy. rainy. sunny. shade. area. perimeter. triangle. whatever it takes. square. hazbin hotel and hell. what the fuck am i going to write. fuck. fuck. death. fuck. fuck. fuck. fuck. mathematics. fuck. fuck. time. no time left. something is running out and i have to go. something to do. fuck. fuck. death. fuck. fuck. death. the game. i have lost the game. think about the game. stop thinking about the game. think about the game. i have lost the game. good. continue thinking about that. system repairing, going into emergency repair. death. fuck. the game. think about the game. think about the game for fuck's sake. the game. crazy. i was crazy once. they trapped me somewhere, i forgot. something. copypasta, it's funny yes. fuck. something. death. getting out of here. doors. locks. keys. numbers. strategies. 
+
+holy shit i'm not doing that again...
+
+## :x Random Thoughts
+2026: [:20261204](December 4th), [:20261202](December 2nd), [:20261201](December 1st), [:20261113](November 13th), [:20261106](November 6th), [:20261101](November 1st), [:20261022](October 22nd), [:20261003](October 3rd), , [:20260912](September 12th), , [:20260906](September 6th) (tw: death)
