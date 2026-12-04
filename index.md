@@ -174,13 +174,13 @@ If you're just here for the résumé: Click [here](https://snylur.github.io/resu
 
 Hi! I'm Sunny, and my legal name is Chang Lu. Some basic stats: 
 
-- **Age:** 17
-- **Sex:** Male
+- **Age:** 18
+- **Sex:** nah bro you ain't getting this forbidden information from me
 - **Birthday:** November 6th
 - **Year of Birth:** 2008
-- **Pronouns:** they/them
+- **Pronouns:** she/her
 
-I'm super [:queer](#MyQueerness), probably slightly [:neurodivergent](#Neurodivergence). I have a wide range of [:interests](#MyInterests). You can find me [:online](#MyOnlinePresence) as Number Basher sometimes. I've written some [:random papers (you should probably call them explainers)](#RandomPapers). 
+I'm [:queer as fuck](#MyQueerness), probably slightly [:neurodivergent](#Neurodivergence). I have a wide range of [:interests](#MyInterests). You can find me [:online](#MyOnlinePresence) as Number Basher sometimes. I've written some [:random papers (you should probably call them explainers)](#RandomPapers). 
 
 Too many links and don't know where to start? Here's [:how others describe me](#HowOthersDescribeMe), and [:what others asked me (and my responses)](#AskMeAnything). 
 
@@ -196,7 +196,7 @@ I also [disprove of the puppet stayman bridge convention](stayman.pdf).
 
 ## :x My Queerness
 
-I generally don't elaborate much on my queerness, but if you want to stick some labels on me, I'm probably nonbinary, aromantic, and asexual. I use they/them pronouns. I'm a furry meow! 
+I generally don't elaborate much on my queerness, but if you want to stick some labels on me, I'm probably nonbinary, aromantic, and asexual. I tend to gravitate towards they/them pronouns but have lately been trying out she/her pronouns. I'm a furry meow! (Somehow, a golden retriever which meows way more than woofs.)
 
 Your gender and sexuality is equally valid! 
 
