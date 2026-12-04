@@ -455,6 +455,7 @@ If you've read all the way till here, either you just scrolled to the bottom or 
 
 ## :x 20261204
 
+```
 upon my untimely arrival at the pearly gates
 slightly before my admission
 the angel had rolled up my sleeves
@@ -481,9 +482,11 @@ didn't know why but the somatization persisted
 wished it to stop but then these were wishes
 
 oh there were wishes
+```
 
 ## :x 20261202
 
+```
 it was about the fragments of our memories
 joined together, end to end
 yet in an order which seemed alien and disoriented
@@ -529,9 +532,11 @@ is it all good then
 
 is it all ended
 ended
+```
 
 ## :x 20261201
 
+```
 when they dance
 they lead me to a trance
 trapped without a stance
@@ -570,9 +575,11 @@ vehemently waning, excruciatingly yelling.
 zero. 
 that's the purpose it serves, 
 at the end of the line.
+```
 
 ## :x 20261113
 
+```
 The fluttering of the butterflies                                                              The stuttering of my voice
 How I precompute my every move                         and                         Rethink every choice                         after it's been made
                                                                                                                                                                                           (after it's been made)    x2
@@ -591,6 +598,7 @@ I don't need no invitation            living my own life            I know what 
 I don't need no d'liberation            living my own life            I know what I want to do and there's nothing more to it
 
 // format may be screwed over, sorry!
+```
 
 ## :x 20261106
 
@@ -853,6 +861,7 @@ When not exploring something mathematics-related (which is great fun to me as we
 
 ## :x 20261022
 
+```
 i watch you tear apart
 my prose
 my lines
@@ -901,9 +910,11 @@ your time
 your self
 to "better it"
 and i just let it be...
+```
 
 ## :x 20261003
 
+```
 bro ken words
 bro ken dreams
 bro ken phra ses
@@ -970,9 +981,11 @@ e very thing has been fore told
 yet i stay
 i stay
 for e very, e very thing
+```
 
 ## :x 20260912
 
+```
 i
 look up on the people who have the courage to finish it all
 because i still want to live
@@ -980,11 +993,14 @@ live all the amazing things in life
 if only i wanted to die
 but i don't
 so it's not so simple
+```
 
 ## :x 20260906
 
 welcome to episode five of my puddles of thought
+
 tw: death
+
 (i'm fine, i just have... bad thinking patterns)
 
 writing. its about words on a paper. letters. things coming into conversation, talking, vocal cords. singing, maybe. music. beethoven. that piano at ross. paper cranes. paper. again. arglin. bridges. linkages. straight lines, lining up, waiting, the essence of time. something about a ripple, crippling, financial strategy and business decisions. something about artificial intelligence and trees, paper. again. repeat. desmos. function. monadic. monad. isolated. death. quick. run. fascinating. glory. gold. autism. something about something i don't really know how to express, but it's there. running through thought. firing. fox. inkblob. something which is too fast to document. youtube. career. flags. my entire life. what is all of it for? but no time. quick. light. fast. lighter. burns. chemistry. love. lack. absense. childhood. astonishment. detonation. bombs. camp. english. mathematics. subjects. objects. toki pona. language of the lost, kasane teto. hatsune miku. death. suicide. forty lives every minute. deaths. deaths. river. blood. red. blue. purple. minecraft. switch. flip flop. adder. something that does mathematics. calculator. that's me. that would be me. some sort of coherence forming. sentences. childhood, in the sense of psychology. seeing typos form and correcting them. es, s, living, not living, something about the arbitrary nature of consciousness itself. systems. nicky case, loopy systems. where i've gone. this very post. parents. death. cycle. death. something. death. something something something something something. i want to live. there's something left for me to do. i want to do that. something. something something but i don't know what. death. spiral. despair. quick. lift. life. conway. game. mathematics. linkages. throw everything. tomatoes. fun. bullshit. integration. fragments. utilities. a joke. something. i forgot, what was i supposed to remember again. death. death. death. something gloomy. rainy. sunny. shade. area. perimeter. triangle. whatever it takes. square. hazbin hotel and hell. what the fuck am i going to write. fuck. fuck. death. fuck. fuck. fuck. fuck. mathematics. fuck. fuck. time. no time left. something is running out and i have to go. something to do. fuck. fuck. death. fuck. fuck. death. the game. i have lost the game. think about the game. stop thinking about the game. think about the game. i have lost the game. good. continue thinking about that. system repairing, going into emergency repair. death. fuck. the game. think about the game. think about the game for fuck's sake. the game. crazy. i was crazy once. they trapped me somewhere, i forgot. something. copypasta, it's funny yes. fuck. something. death. getting out of here. doors. locks. keys. numbers. strategies. 
