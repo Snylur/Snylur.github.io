@@ -992,4 +992,4 @@ writing. its about words on a paper. letters. things coming into conversation, t
 holy shit i'm not doing that again...
 
 ## :x Random Thoughts
-2026: [:20261204](December 4th), [:20261202](December 2nd), [:20261201](December 1st), [:20261113](November 13th), [:20261106](November 6th), [:20261101](November 1st), [:20261022](October 22nd), [:20261003](October 3rd), , [:20260912](September 12th), , [:20260906](September 6th) (tw: death)
+2026: [:20261204](December 4th), [:20261202](December 2nd), [:20261201](December 1st), [:20261113](November 13th), [:20261106](November 6th), [:20261101](November 1st), [:20261022](October 22nd), [:20261003](October 3rd), [:20260912](September 12th), [:20260906](September 6th) (tw: death)
