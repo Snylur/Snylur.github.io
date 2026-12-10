@@ -369,7 +369,7 @@ On WeChat:
 - You have curiosity
 - You have a passion for mathematics
 - You want to understand yourself
-- you have intelligence beyond imagination
+- You have intelligence beyond imagination
 
 ## :x Ask Me Anything
 
