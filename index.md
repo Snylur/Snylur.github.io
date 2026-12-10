@@ -367,6 +367,9 @@ On WeChat:
 - You have a sense of innocence
 - You have a brilliant mind
 - You have curiosity
+- You have a passion for mathematics
+- You want to understand yourself
+- you have intelligence beyond imagination
 
 ## :x Ask Me Anything
 
